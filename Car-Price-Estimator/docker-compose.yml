@@ -1,7 +1,7 @@
 services:
 # ตู้สำหรับรัน model Python 
   model:
-    build: ./TESA-Small-Project 
+    build: ./Project_1 
     ports: 
       - "5000:5000"
     restart: unless-stopped

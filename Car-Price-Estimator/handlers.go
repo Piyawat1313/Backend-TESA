@@ -35,7 +35,7 @@ func predictPriceHandler(c *gin.Context) {
 	}
 
 	// การสื่อสารระหว่าง Model
-	pythonURL := "http://localhost:5000/predict" // สำหรับเครื่องตัวเอง
+	pythonURL := "http://model:5000/predict" // สำหรับเครื่องตัวเอง
 	// แปลงข้อมูล input เป็น JSON String เพื่อส่งต่อ
 	jsonData, err := json.Marshal(input)
 	if err != nil {

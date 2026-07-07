@@ -13,7 +13,7 @@ print("--- 1. Loading Data ---")
 DATA_PATH = os.path.join("data", "Car_Price_Prediction.csv")
 
 if not os.path.exists(DATA_PATH):
-    raise FileNotFoundError(f"ไม่พบไฟล์ข้อมูลที่ {DATA_PATH} กรุณาตรวจสอบว่ามีโฟลเดอร์ data และไฟล์ CSV อยู่จริง")
+    raise FileNotFoundError(f"ไม่พบไฟล์ข้อมูลที่ {DATA_PATH}")
 
 df = pd.read_csv(DATA_PATH)
 
@@ -79,4 +79,4 @@ MODEL_PATH = os.path.join("models", "car_price_model.joblib")
 
 # บันทึกโมเดลลงไฟล์
 joblib.dump(model_pipeline, MODEL_PATH)
-print(f"✅ บันทึกไฟล์โมเดลเสร็จสมบูรณ์ไว้ที่: {MODEL_PATH}")
+print(f"บันทึกไฟล์โมเดลเสร็จสมบูรณ์ไว้ที่: {MODEL_PATH}")

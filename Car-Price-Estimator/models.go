@@ -6,8 +6,8 @@ type CarInput struct {
 	Brand        string  `json:"brand" binding:"required"`
 	Model        string  `json:"model_name" binding:"required,gte=0"`
 	Year         int     `json:"year" binding:"required,gte=1900"`
-	Mileage      float64 `json:"mileage" binding:"required,gte=0"`
-	EngineSize   float64 `json:"engine_size" binding:"required,gte=0"`
+	Mileage      float64 `json:"mileage" binding:"gte=0"`
+	EngineSize   float64 `json:"engine_size" binding:"gte=0"`
 	FuelType     string  `json:"fuel_type" binding:"required,gte=0"`
 	Transmission string  `json:"transmission" binding:"required,gte=0"`
 }
