@@ -11,10 +11,10 @@ import (
 )
 
 type Course struct {
-	ID         int     `json: "id"`
-	Coursename string  `json: "course_name"`
-	Price      float64 `json: "price"`
-	Instructor string  `json: "instructor"`
+	ID         int     `json:"id"`
+	Coursename string  `json:"course_name"`
+	Price      float64 `json:"price"`
+	Instructor string  `json:"instructor"`
 }
 
 var CourseList []Course
@@ -57,7 +57,7 @@ func getNextId() int {
 			highestId = course.ID
 		}
 	}
-	return highestId
+	return highestId + 1
 }
 
 func findID(ID int) (*Course, int) {
@@ -102,7 +102,7 @@ func courseHandler(w http.ResponseWriter, r *http.Request) {
 			w.WriteHeader(http.StatusBadRequest)
 			return
 		}
-		err = json.Unmarshal(byteBody, updateCourse)
+		err = json.Unmarshal(byteBody, &updateCourse)
 
 		if err != nil {
 			w.WriteHeader(http.StatusBadRequest)
@@ -143,7 +143,7 @@ func coursesHandler(w http.ResponseWriter, r *http.Request) {
 			w.WriteHeader(http.StatusBadRequest)
 			return
 		}
-		err = json.Unmarshal(BodyByte, newCourse)
+		err = json.Unmarshal(BodyByte, &newCourse)
 
 		if err != nil {
 			w.WriteHeader(http.StatusBadRequest)

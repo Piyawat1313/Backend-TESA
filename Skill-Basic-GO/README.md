@@ -66,7 +66,13 @@ Json มีการ return ออกไปเป็น Object and error
         - /course/101 --> ดูข้อมูลของ course ที่ ID 101 
         - /devlab/task/579 --> แสดงข้อมูลในแบบฝึกหัดใน task นั้นๆ
 
+## Middleware
+- เป็นตัวกลางระหว่าง client --> server หรือตัวกลางระหว่าง server --> server และเป็นตัวกลางระหว่าง handleRequest --> handleResponse
+- เหมาะสำหรับการทำ logging
 
+
+# CORS
+- การแบ่งปันทรัพยากรณ์ร่วมกัน 
 
 ## วิธีการประกาศตัวแปร
 ```GO
