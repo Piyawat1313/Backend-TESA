@@ -11,11 +11,9 @@ func insertProduct(alldatas Alldata) (int, error) {
 	defer cancle()
 
 	results, err := Db.ExecContext(ctx, `INSERT INTO Alldata(
-	id,
 	Fname,
 	Lname,
-	tel) VALUES (?, ?, ?, ?)`,
-		alldatas.Id,
+	tel) VALUES ( ?, ?, ?)`,
 		alldatas.Fname,
 		alldatas.Lname,
 		alldatas.Tel)

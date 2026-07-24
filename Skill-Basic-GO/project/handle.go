@@ -21,12 +21,12 @@ func handleAlldatas(w http.ResponseWriter, r *http.Request) {
 		j, err := json.Marshal(AlldataList)
 
 		if err != nil {
-			log.Fatal(err)
+			log.Println(err)
 		}
 
 		_, err = w.Write(j)
 		if err != nil {
-			log.Fatal(err)
+			log.Println(err)
 		}
 
 	case http.MethodPost:
