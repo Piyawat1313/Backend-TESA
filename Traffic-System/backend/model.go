@@ -1,12 +1,18 @@
 package main
 
-import "time"
+import (
+	"sync"
+	"time"
+
+	"github.com/gorilla/websocket"
+)
 
 // TrafficData โครงสร้างรองรับ JSON จากฝั่ง AI
 type TrafficData struct {
-	CameraID   string     `json:"gate_id"`
-	Time       time.Time  `json:"timestamp"`
-	Detections Detections `json:"detections"`
+	CameraID    string     `json:"camera_id"`
+	Time        time.Time  `json:"timestamp"`
+	Detections  Detections `json:"detections"`
+	IsCongested bool       `json:"is_congested"`
 }
 
 // โครงสร้างประเภทรถ
@@ -22,3 +28,9 @@ const (
 	ColorRed   = "\033[31;1m"
 	ColorGreen = "\033[32;1m"
 )
+
+// Hub give client connect websocket ทั้งหมด และกระจายข้อความออกไป
+type Hub struct {
+	mu     sync.Mutex
+	client map[*websocket.Conn]bool
+}
