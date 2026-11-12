@@ -1,0 +1,13 @@
+__pycache__
+*.pyc
+
+Get-data/
+
+.vscode/
+
+model/
+.py
+
+*.png
+
+*Requirements.md

@@ -1,0 +1,1279 @@
+{
+  "grades": [
+    {
+      "id": "FR",
+      "name": "Fine Robusta",
+      "screen_min": 16,
+      "max_defect_percent": 0.5,
+      "min_cupping_score": 80,
+      "max_moisture_percent": 12.0,
+      "description": "เกรดพิเศษ ผ่านการคัดและคัปปิ้ง คะแนน 80 ขึ้นไป"
+    },
+    {
+      "id": "PR",
+      "name": "Premium Robusta",
+      "screen_min": 16,
+      "max_defect_percent": 1.0,
+      "min_cupping_score": 75,
+      "max_moisture_percent": 12.5,
+      "description": "คุณภาพสูง เมล็ดสม่ำเสมอ ตำหนิน้อย"
+    },
+    {
+      "id": "G1-S18",
+      "name": "Grade 1 Screen 18",
+      "screen_min": 18,
+      "max_defect_percent": 2.0,
+      "min_cupping_score": null,
+      "max_moisture_percent": 12.5,
+      "description": "เมล็ดใหญ่ ตำหนิไม่เกิน 2%"
+    },
+    {
+      "id": "G1-S16",
+      "name": "Grade 1 Screen 16",
+      "screen_min": 16,
+      "max_defect_percent": 2.0,
+      "min_cupping_score": null,
+      "max_moisture_percent": 12.5,
+      "description": "เมล็ดขนาดกลางค่อนใหญ่ ตำหนิไม่เกิน 2%"
+    },
+    {
+      "id": "G2-S13",
+      "name": "Grade 2 Screen 13",
+      "screen_min": 13,
+      "max_defect_percent": 5.0,
+      "min_cupping_score": null,
+      "max_moisture_percent": 13.0,
+      "description": "เกรดเชิงพาณิชย์ ตำหนิไม่เกิน 5%"
+    },
+    {
+      "id": "G3",
+      "name": "Grade 3 Commercial",
+      "screen_min": 12,
+      "max_defect_percent": 8.0,
+      "min_cupping_score": null,
+      "max_moisture_percent": 13.0,
+      "description": "เกรดอุตสาหกรรม เหมาะกับกาแฟสำเร็จรูป"
+    }
+  ],
+  "farms": [
+    {
+      "id": "F001",
+      "name": "ไร่ภูผาหมอก",
+      "province": "ชุมพร",
+      "district": "ท่าแซะ",
+      "altitude_m": 120,
+      "owner": "สุดา พรมมา",
+      "certified_organic": true
+    },
+    {
+      "id": "F002",
+      "name": "สวนเขาทะลุ",
+      "province": "ชุมพร",
+      "district": "สวี",
+      "altitude_m": 85,
+      "owner": "สุดา พรมมา",
+      "certified_organic": true
+    },
+    {
+      "id": "F003",
+      "name": "ไร่ลมทะเลใต้",
+      "province": "ระนอง",
+      "district": "กระบุรี",
+      "altitude_m": 150,
+      "owner": "มาลี รักไร่",
+      "certified_organic": true
+    },
+    {
+      "id": "F004",
+      "name": "สวนน้ำตกเงิน",
+      "province": "สุราษฎร์ธานี",
+      "district": "บ้านตาขุน",
+      "altitude_m": 210,
+      "owner": "สมชาย ใจดี",
+      "certified_organic": false
+    },
+    {
+      "id": "F005",
+      "name": "ไร่ดอยคลองลึก",
+      "province": "กระบี่",
+      "district": "ปลายพระยา",
+      "altitude_m": 95,
+      "owner": "วิชัย เขียวสด",
+      "certified_organic": true
+    },
+    {
+      "id": "F006",
+      "name": "สวนหมอกเช้า",
+      "province": "นครศรีธรรมราช",
+      "district": "พิปูน",
+      "altitude_m": 320,
+      "owner": "อรุณี แสงทอง",
+      "certified_organic": true
+    },
+    {
+      "id": "F007",
+      "name": "ไร่ใบเขียวขจี",
+      "province": "ชุมพร",
+      "district": "พะโต๊ะ",
+      "altitude_m": 260,
+      "owner": "สมชาย ใจดี",
+      "certified_organic": true
+    },
+    {
+      "id": "F008",
+      "name": "สวนตะวันรุ่ง",
+      "province": "ระนอง",
+      "district": "ละอุ่น",
+      "altitude_m": 180,
+      "owner": "วิชัย เขียวสด",
+      "certified_organic": false
+    }
+  ],
+  "beans": [
+    {
+      "id": "RB003",
+      "sku": "ROB-G1-S18-003",
+      "name": "ป่าฝน G1-S18",
+      "grade_id": "G1-S18",
+      "farm_id": "F002",
+      "process": "Natural",
+      "screen_size": 18,
+      "moisture_percent": 11.6,
+      "defect_percent": 0.42,
+      "cupping_score": 71.42,
+      "flavor_notes": [
+        "ไม้หอม",
+        "ดาร์กคาราเมล",
+        "ถั่วคั่ว"
+      ],
+      "harvest_year": 2025,
+      "price_thb_per_kg": 171,
+      "stock_kg": 966,
+      "available": true,
+      "created_at": "2025-07-09T08:00:00Z"
+    },
+    {
+      "id": "RB004",
+      "sku": "ROB-G3-004",
+      "name": "หมอกภูผา G3",
+      "grade_id": "G3",
+      "farm_id": "F004",
+      "process": "Natural",
+      "screen_size": 12,
+      "moisture_percent": 12.1,
+      "defect_percent": 0.53,
+      "cupping_score": 74.16,
+      "flavor_notes": [
+        "สโมกี้",
+        "น้ำตาลทรายแดง",
+        "เครื่องเทศ"
+      ],
+      "harvest_year": 2024,
+      "price_thb_per_kg": 101,
+      "stock_kg": 1892,
+      "available": true,
+      "created_at": "2024-11-15T08:00:00Z"
+    },
+    {
+      "id": "RB005",
+      "sku": "ROB-PR-005",
+      "name": "ผาแดง PR",
+      "grade_id": "PR",
+      "farm_id": "F003",
+      "process": "Honey",
+      "screen_size": 17,
+      "moisture_percent": 11.9,
+      "defect_percent": 0.9,
+      "cupping_score": 76.23,
+      "flavor_notes": [
+        "ซีเรียล",
+        "น้ำตาลทรายแดง",
+        "เครื่องเทศ"
+      ],
+      "harvest_year": 2026,
+      "price_thb_per_kg": 345,
+      "stock_kg": 0,
+      "available": false,
+      "created_at": "2026-01-28T08:00:00Z"
+    },
+    {
+      "id": "RB007",
+      "sku": "ROB-PR-007",
+      "name": "คลื่นลม PR",
+      "grade_id": "PR",
+      "farm_id": "F007",
+      "process": "Honey",
+      "screen_size": 17,
+      "moisture_percent": 12.1,
+      "defect_percent": 0.51,
+      "cupping_score": 75.79,
+      "flavor_notes": [
+        "ดาร์กคาราเมล",
+        "ไม้หอม",
+        "เครื่องเทศ"
+      ],
+      "harvest_year": 2024,
+      "price_thb_per_kg": 281,
+      "stock_kg": 1124,
+      "available": true,
+      "created_at": "2024-09-01T08:00:00Z"
+    },
+    {
+      "id": "RB008",
+      "sku": "ROB-G1-S16-008",
+      "name": "ทับทิมป่า G1-S16",
+      "grade_id": "G1-S16",
+      "farm_id": "F008",
+      "process": "Natural",
+      "screen_size": 16,
+      "moisture_percent": 11.1,
+      "defect_percent": 1.76,
+      "cupping_score": 68.18,
+      "flavor_notes": [
+        "ดาร์กคาราเมล",
+        "สโมกี้",
+        "โกโก้"
+      ],
+      "harvest_year": 2025,
+      "price_thb_per_kg": 166,
+      "stock_kg": 1110,
+      "available": true,
+      "created_at": "2025-03-05T08:00:00Z"
+    },
+    {
+      "id": "RB009",
+      "sku": "ROB-G1-S16-009",
+      "name": "รุ่งอรุณ G1-S16",
+      "grade_id": "G1-S16",
+      "farm_id": "F003",
+      "process": "Natural",
+      "screen_size": 17,
+      "moisture_percent": 12.1,
+      "defect_percent": 1.38,
+      "cupping_score": 70.39,
+      "flavor_notes": [
+        "ไม้หอม",
+        "ซีเรียล",
+        "น้ำตาลทรายแดง"
+      ],
+      "harvest_year": 2026,
+      "price_thb_per_kg": 151,
+      "stock_kg": 267,
+      "available": true,
+      "created_at": "2026-04-08T08:00:00Z"
+    },
+    {
+      "id": "RB010",
+      "sku": "ROB-FR-010",
+      "name": "ศิลาดำ FR",
+      "grade_id": "FR",
+      "farm_id": "F001",
+      "process": "Washed",
+      "screen_size": 16,
+      "moisture_percent": 10.6,
+      "defect_percent": 0.32,
+      "cupping_score": 82.94,
+      "flavor_notes": [
+        "เครื่องเทศ",
+        "ดาร์กคาราเมล",
+        "หอมช็อกโกแลต"
+      ],
+      "harvest_year": 2024,
+      "price_thb_per_kg": 468,
+      "stock_kg": 507,
+      "available": true,
+      "created_at": "2024-11-16T08:00:00Z"
+    },
+    {
+      "id": "RB011",
+      "sku": "ROB-G1-S18-011",
+      "name": "ศิลาดำ G1-S18",
+      "grade_id": "G1-S18",
+      "farm_id": "F003",
+      "process": "Natural",
+      "screen_size": 18,
+      "moisture_percent": 12.2,
+      "defect_percent": 1.61,
+      "cupping_score": 74.51,
+      "flavor_notes": [
+        "เครื่องเทศ",
+        "ดาร์กคาราเมล",
+        "ผลไม้แห้ง"
+      ],
+      "harvest_year": 2026,
+      "price_thb_per_kg": 176,
+      "stock_kg": 861,
+      "available": true,
+      "created_at": "2026-08-28T08:00:00Z"
+    },
+    {
+      "id": "RB012",
+      "sku": "ROB-G2-S13-012",
+      "name": "ลมทะเล G2-S13",
+      "grade_id": "G2-S13",
+      "farm_id": "F002",
+      "process": "Natural",
+      "screen_size": 13,
+      "moisture_percent": 11.8,
+      "defect_percent": 2.68,
+      "cupping_score": 68.55,
+      "flavor_notes": [
+        "ถั่วคั่ว",
+        "ซีเรียล",
+        "สโมกี้"
+      ],
+      "harvest_year": 2026,
+      "price_thb_per_kg": 116,
+      "stock_kg": 1910,
+      "available": true,
+      "created_at": "2026-02-15T08:00:00Z"
+    },
+    {
+      "id": "RB013",
+      "sku": "ROB-G2-S13-013",
+      "name": "ใบเตยหอม G2-S13",
+      "grade_id": "G2-S13",
+      "farm_id": "F002",
+      "process": "Natural",
+      "screen_size": 13,
+      "moisture_percent": 12.9,
+      "defect_percent": 4.24,
+      "cupping_score": 68.46,
+      "flavor_notes": [
+        "ถั่วคั่ว",
+        "ซีเรียล",
+        "โกโก้"
+      ],
+      "harvest_year": 2026,
+      "price_thb_per_kg": 122,
+      "stock_kg": 1868,
+      "available": true,
+      "created_at": "2026-01-06T08:00:00Z"
+    },
+    {
+      "id": "RB014",
+      "sku": "ROB-G1-S18-014",
+      "name": "ดาวเหนือสวน G1-S18",
+      "grade_id": "G1-S18",
+      "farm_id": "F007",
+      "process": "Natural",
+      "screen_size": 19,
+      "moisture_percent": 12.4,
+      "defect_percent": 1.99,
+      "cupping_score": 70.39,
+      "flavor_notes": [
+        "ผลไม้แห้ง",
+        "โกโก้",
+        "ถั่วคั่ว"
+      ],
+      "harvest_year": 2025,
+      "price_thb_per_kg": 156,
+      "stock_kg": 139,
+      "available": true,
+      "created_at": "2025-10-24T08:00:00Z"
+    },
+    {
+      "id": "RB015",
+      "sku": "ROB-G1-S16-015",
+      "name": "เงาไม้ G1-S16",
+      "grade_id": "G1-S16",
+      "farm_id": "F006",
+      "process": "Semi-washed",
+      "screen_size": 17,
+      "moisture_percent": 11.2,
+      "defect_percent": 1.92,
+      "cupping_score": 68.51,
+      "flavor_notes": [
+        "ดาร์กคาราเมล",
+        "ถั่วคั่ว",
+        "สโมกี้"
+      ],
+      "harvest_year": 2026,
+      "price_thb_per_kg": 157,
+      "stock_kg": 501,
+      "available": true,
+      "created_at": "2026-07-04T08:00:00Z"
+    },
+    {
+      "id": "RB016",
+      "sku": "ROB-G3-016",
+      "name": "ศิลาดำ G3",
+      "grade_id": "G3",
+      "farm_id": "F004",
+      "process": "Natural",
+      "screen_size": 12,
+      "moisture_percent": 12.5,
+      "defect_percent": 4.52,
+      "cupping_score": 73.21,
+      "flavor_notes": [
+        "น้ำตาลทรายแดง",
+        "ไม้หอม",
+        "เครื่องเทศ"
+      ],
+      "harvest_year": 2024,
+      "price_thb_per_kg": 101,
+      "stock_kg": 563,
+      "available": true,
+      "created_at": "2024-07-05T08:00:00Z"
+    },
+    {
+      "id": "RB017",
+      "sku": "ROB-G2-S13-017",
+      "name": "มรกตใต้ G2-S13",
+      "grade_id": "G2-S13",
+      "farm_id": "F005",
+      "process": "Natural",
+      "screen_size": 14,
+      "moisture_percent": 13.0,
+      "defect_percent": 4.98,
+      "cupping_score": 72.12,
+      "flavor_notes": [
+        "ดาร์กคาราเมล",
+        "ผลไม้แห้ง",
+        "เครื่องเทศ"
+      ],
+      "harvest_year": 2024,
+      "price_thb_per_kg": 123,
+      "stock_kg": 0,
+      "available": false,
+      "created_at": "2024-04-12T08:00:00Z"
+    },
+    {
+      "id": "RB018",
+      "sku": "ROB-G1-S18-018",
+      "name": "ดาวเหนือสวน G1-S18",
+      "grade_id": "G1-S18",
+      "farm_id": "F008",
+      "process": "Semi-washed",
+      "screen_size": 19,
+      "moisture_percent": 11.8,
+      "defect_percent": 1.34,
+      "cupping_score": 75.5,
+      "flavor_notes": [
+        "ผลไม้แห้ง",
+        "ไม้หอม",
+        "ดาร์กคาราเมล"
+      ],
+      "harvest_year": 2026,
+      "price_thb_per_kg": 187,
+      "stock_kg": 0,
+      "available": false,
+      "created_at": "2026-12-18T08:00:00Z"
+    },
+    {
+      "id": "RB019",
+      "sku": "ROB-PR-019",
+      "name": "ลมทะเล PR",
+      "grade_id": "PR",
+      "farm_id": "F005",
+      "process": "Washed",
+      "screen_size": 17,
+      "moisture_percent": 12.0,
+      "defect_percent": 0.26,
+      "cupping_score": 78.02,
+      "flavor_notes": [
+        "โกโก้",
+        "ไม้หอม",
+        "หอมช็อกโกแลต"
+      ],
+      "harvest_year": 2026,
+      "price_thb_per_kg": 277,
+      "stock_kg": 586,
+      "available": true,
+      "created_at": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "RB020",
+      "sku": "ROB-G1-S18-020",
+      "name": "ทองระนอง G1-S18",
+      "grade_id": "G1-S18",
+      "farm_id": "F003",
+      "process": "Semi-washed",
+      "screen_size": 18,
+      "moisture_percent": 11.8,
+      "defect_percent": 0.86,
+      "cupping_score": 73.73,
+      "flavor_notes": [
+        "หอมช็อกโกแลต",
+        "ดาร์กคาราเมล",
+        "ผลไม้แห้ง"
+      ],
+      "harvest_year": 2025,
+      "price_thb_per_kg": 187,
+      "stock_kg": 325,
+      "available": true,
+      "created_at": "2025-09-02T08:00:00Z"
+    },
+    {
+      "id": "RB021",
+      "sku": "ROB-G2-S13-021",
+      "name": "ดาวเหนือสวน G2-S13",
+      "grade_id": "G2-S13",
+      "farm_id": "F003",
+      "process": "Natural",
+      "screen_size": 13,
+      "moisture_percent": 12.8,
+      "defect_percent": 1.05,
+      "cupping_score": 71.87,
+      "flavor_notes": [
+        "เครื่องเทศ",
+        "ดาร์กคาราเมล",
+        "น้ำตาลทรายแดง"
+      ],
+      "harvest_year": 2024,
+      "price_thb_per_kg": 131,
+      "stock_kg": 852,
+      "available": true,
+      "created_at": "2024-10-24T08:00:00Z"
+    },
+    {
+      "id": "RB022",
+      "sku": "ROB-PR-022",
+      "name": "ทับทิมป่า PR",
+      "grade_id": "PR",
+      "farm_id": "F004",
+      "process": "Semi-washed",
+      "screen_size": 16,
+      "moisture_percent": 11.3,
+      "defect_percent": 0.92,
+      "cupping_score": 79.32,
+      "flavor_notes": [
+        "ซีเรียล",
+        "เครื่องเทศ",
+        "ไม้หอม"
+      ],
+      "harvest_year": 2024,
+      "price_thb_per_kg": 282,
+      "stock_kg": 803,
+      "available": true,
+      "created_at": "2024-01-28T08:00:00Z"
+    },
+    {
+      "id": "RB023",
+      "sku": "ROB-G1-S16-023",
+      "name": "ลมทะเล G1-S16",
+      "grade_id": "G1-S16",
+      "farm_id": "F004",
+      "process": "Natural",
+      "screen_size": 16,
+      "moisture_percent": 11.3,
+      "defect_percent": 1.32,
+      "cupping_score": 75.35,
+      "flavor_notes": [
+        "ซีเรียล",
+        "น้ำตาลทรายแดง",
+        "ไม้หอม"
+      ],
+      "harvest_year": 2025,
+      "price_thb_per_kg": 167,
+      "stock_kg": 591,
+      "available": true,
+      "created_at": "2025-06-21T08:00:00Z"
+    },
+    {
+      "id": "RB024",
+      "sku": "ROB-G1-S16-024",
+      "name": "ทับทิมป่า G1-S16",
+      "grade_id": "G1-S16",
+      "farm_id": "F006",
+      "process": "Natural",
+      "screen_size": 16,
+      "moisture_percent": 11.9,
+      "defect_percent": 1.97,
+      "cupping_score": 76.45,
+      "flavor_notes": [
+        "หอมช็อกโกแลต",
+        "ดาร์กคาราเมล",
+        "ซีเรียล"
+      ],
+      "harvest_year": 2024,
+      "price_thb_per_kg": 148,
+      "stock_kg": 913,
+      "available": true,
+      "created_at": "2024-10-17T08:00:00Z"
+    },
+    {
+      "id": "RB025",
+      "sku": "ROB-PR-025",
+      "name": "รุ่งอรุณ PR",
+      "grade_id": "PR",
+      "farm_id": "F004",
+      "process": "Natural",
+      "screen_size": 17,
+      "moisture_percent": 12.4,
+      "defect_percent": 0.54,
+      "cupping_score": 76.27,
+      "flavor_notes": [
+        "เครื่องเทศ",
+        "น้ำตาลทรายแดง",
+        "ซีเรียล"
+      ],
+      "harvest_year": 2026,
+      "price_thb_per_kg": 275,
+      "stock_kg": 696,
+      "available": true,
+      "created_at": "2026-10-11T08:00:00Z"
+    },
+    {
+      "id": "RB026",
+      "sku": "ROB-G1-S16-026",
+      "name": "ผาแดง G1-S16",
+      "grade_id": "G1-S16",
+      "farm_id": "F002",
+      "process": "Natural",
+      "screen_size": 17,
+      "moisture_percent": 11.6,
+      "defect_percent": 0.8,
+      "cupping_score": 74.48,
+      "flavor_notes": [
+        "ไม้หอม",
+        "ผลไม้แห้ง",
+        "ถั่วคั่ว"
+      ],
+      "harvest_year": 2025,
+      "price_thb_per_kg": 142,
+      "stock_kg": 796,
+      "available": true,
+      "created_at": "2025-11-24T08:00:00Z"
+    },
+    {
+      "id": "RB027",
+      "sku": "ROB-G3-027",
+      "name": "ดาวเหนือสวน G3",
+      "grade_id": "G3",
+      "farm_id": "F005",
+      "process": "Natural",
+      "screen_size": 12,
+      "moisture_percent": 12.1,
+      "defect_percent": 4.64,
+      "cupping_score": 71.65,
+      "flavor_notes": [
+        "น้ำตาลทรายแดง",
+        "โกโก้",
+        "ผลไม้แห้ง"
+      ],
+      "harvest_year": 2024,
+      "price_thb_per_kg": 96,
+      "stock_kg": 989,
+      "available": true,
+      "created_at": "2024-12-06T08:00:00Z"
+    },
+    {
+      "id": "RB028",
+      "sku": "ROB-G1-S16-028",
+      "name": "ศิลาดำ G1-S16",
+      "grade_id": "G1-S16",
+      "farm_id": "F005",
+      "process": "Natural",
+      "screen_size": 16,
+      "moisture_percent": 12.2,
+      "defect_percent": 1.5,
+      "cupping_score": 72.64,
+      "flavor_notes": [
+        "ไม้หอม",
+        "เครื่องเทศ",
+        "ผลไม้แห้ง"
+      ],
+      "harvest_year": 2026,
+      "price_thb_per_kg": 141,
+      "stock_kg": 0,
+      "available": false,
+      "created_at": "2026-08-14T08:00:00Z"
+    },
+    {
+      "id": "RB029",
+      "sku": "ROB-G3-029",
+      "name": "เงาไม้ G3",
+      "grade_id": "G3",
+      "farm_id": "F004",
+      "process": "Natural",
+      "screen_size": 12,
+      "moisture_percent": 11.7,
+      "defect_percent": 5.5,
+      "cupping_score": 74.47,
+      "flavor_notes": [
+        "ดาร์กคาราเมล",
+        "ซีเรียล",
+        "เครื่องเทศ"
+      ],
+      "harvest_year": 2025,
+      "price_thb_per_kg": 90,
+      "stock_kg": 1080,
+      "available": true,
+      "created_at": "2025-08-02T08:00:00Z"
+    },
+    {
+      "id": "RB030",
+      "sku": "ROB-G1-S16-030",
+      "name": "ป่าฝน G1-S16",
+      "grade_id": "G1-S16",
+      "farm_id": "F002",
+      "process": "Semi-washed",
+      "screen_size": 17,
+      "moisture_percent": 11.9,
+      "defect_percent": 1.9,
+      "cupping_score": 72.11,
+      "flavor_notes": [
+        "โกโก้",
+        "ผลไม้แห้ง",
+        "ซีเรียล"
+      ],
+      "harvest_year": 2025,
+      "price_thb_per_kg": 166,
+      "stock_kg": 1857,
+      "available": true,
+      "created_at": "2025-03-24T08:00:00Z"
+    },
+    {
+      "id": "RB031",
+      "sku": "ROB-G2-S13-031",
+      "name": "ใบเตยหอม G2-S13",
+      "grade_id": "G2-S13",
+      "farm_id": "F008",
+      "process": "Semi-washed",
+      "screen_size": 13,
+      "moisture_percent": 12.6,
+      "defect_percent": 2.61,
+      "cupping_score": 70.33,
+      "flavor_notes": [
+        "เครื่องเทศ",
+        "ไม้หอม",
+        "โกโก้"
+      ],
+      "harvest_year": 2024,
+      "price_thb_per_kg": 110,
+      "stock_kg": 576,
+      "available": true,
+      "created_at": "2024-06-11T08:00:00Z"
+    },
+    {
+      "id": "RB032",
+      "sku": "ROB-G3-032",
+      "name": "รุ่งอรุณ G3",
+      "grade_id": "G3",
+      "farm_id": "F002",
+      "process": "Semi-washed",
+      "screen_size": 12,
+      "moisture_percent": 12.6,
+      "defect_percent": 0.51,
+      "cupping_score": 69.25,
+      "flavor_notes": [
+        "ซีเรียล",
+        "น้ำตาลทรายแดง",
+        "โกโก้"
+      ],
+      "harvest_year": 2024,
+      "price_thb_per_kg": 95,
+      "stock_kg": 880,
+      "available": true,
+      "created_at": "2024-07-25T08:00:00Z"
+    },
+    {
+      "id": "RB033",
+      "sku": "ROB-G1-S16-033",
+      "name": "รุ่งอรุณ G1-S16",
+      "grade_id": "G1-S16",
+      "farm_id": "F001",
+      "process": "Natural",
+      "screen_size": 16,
+      "moisture_percent": 12.4,
+      "defect_percent": 0.6,
+      "cupping_score": 75.71,
+      "flavor_notes": [
+        "ซีเรียล",
+        "สโมกี้",
+        "เครื่องเทศ"
+      ],
+      "harvest_year": 2026,
+      "price_thb_per_kg": 153,
+      "stock_kg": 1014,
+      "available": true,
+      "created_at": "2026-01-13T08:00:00Z"
+    },
+    {
+      "id": "RB034",
+      "sku": "ROB-G1-S18-034",
+      "name": "ทับทิมป่า G1-S18",
+      "grade_id": "G1-S18",
+      "farm_id": "F007",
+      "process": "Natural",
+      "screen_size": 19,
+      "moisture_percent": 11.8,
+      "defect_percent": 1.81,
+      "cupping_score": 74.52,
+      "flavor_notes": [
+        "สโมกี้",
+        "หอมช็อกโกแลต",
+        "ดาร์กคาราเมล"
+      ],
+      "harvest_year": 2025,
+      "price_thb_per_kg": 175,
+      "stock_kg": 0,
+      "available": false,
+      "created_at": "2025-01-09T08:00:00Z"
+    },
+    {
+      "id": "RB035",
+      "sku": "ROB-G1-S18-035",
+      "name": "สายหมอก G1-S18",
+      "grade_id": "G1-S18",
+      "farm_id": "F004",
+      "process": "Natural",
+      "screen_size": 18,
+      "moisture_percent": 12.1,
+      "defect_percent": 1.66,
+      "cupping_score": 72.09,
+      "flavor_notes": [
+        "ไม้หอม",
+        "ดาร์กคาราเมล",
+        "โกโก้"
+      ],
+      "harvest_year": 2025,
+      "price_thb_per_kg": 149,
+      "stock_kg": 1969,
+      "available": true,
+      "created_at": "2025-06-08T08:00:00Z"
+    },
+    {
+      "id": "RB036",
+      "sku": "ROB-G1-S16-036",
+      "name": "หมอกภูผา G1-S16",
+      "grade_id": "G1-S16",
+      "farm_id": "F001",
+      "process": "Natural",
+      "screen_size": 17,
+      "moisture_percent": 11.2,
+      "defect_percent": 0.25,
+      "cupping_score": 74.79,
+      "flavor_notes": [
+        "ดาร์กคาราเมล",
+        "เครื่องเทศ",
+        "โกโก้"
+      ],
+      "harvest_year": 2024,
+      "price_thb_per_kg": 161,
+      "stock_kg": 363,
+      "available": true,
+      "created_at": "2024-10-20T08:00:00Z"
+    },
+    {
+      "id": "RB037",
+      "sku": "ROB-G3-037",
+      "name": "ดาวเหนือสวน G3",
+      "grade_id": "G3",
+      "farm_id": "F002",
+      "process": "Natural",
+      "screen_size": 13,
+      "moisture_percent": 11.5,
+      "defect_percent": 2.5,
+      "cupping_score": 75.0,
+      "flavor_notes": [
+        "ซีเรียล",
+        "สโมกี้",
+        "เครื่องเทศ"
+      ],
+      "harvest_year": 2024,
+      "price_thb_per_kg": 87,
+      "stock_kg": 1304,
+      "available": true,
+      "created_at": "2024-04-04T08:00:00Z"
+    },
+    {
+      "id": "RB038",
+      "sku": "ROB-G2-S13-038",
+      "name": "สายหมอก G2-S13",
+      "grade_id": "G2-S13",
+      "farm_id": "F005",
+      "process": "Natural",
+      "screen_size": 14,
+      "moisture_percent": 12.7,
+      "defect_percent": 1.74,
+      "cupping_score": 75.65,
+      "flavor_notes": [
+        "ซีเรียล",
+        "น้ำตาลทรายแดง",
+        "ดาร์กคาราเมล"
+      ],
+      "harvest_year": 2026,
+      "price_thb_per_kg": 123,
+      "stock_kg": 1759,
+      "available": true,
+      "created_at": "2026-07-27T08:00:00Z"
+    },
+    {
+      "id": "RB039",
+      "sku": "ROB-G1-S16-039",
+      "name": "ทับทิมป่า G1-S16",
+      "grade_id": "G1-S16",
+      "farm_id": "F007",
+      "process": "Natural",
+      "screen_size": 17,
+      "moisture_percent": 11.2,
+      "defect_percent": 0.35,
+      "cupping_score": 76.65,
+      "flavor_notes": [
+        "ผลไม้แห้ง",
+        "ไม้หอม",
+        "โกโก้"
+      ],
+      "harvest_year": 2026,
+      "price_thb_per_kg": 152,
+      "stock_kg": 1233,
+      "available": true,
+      "created_at": "2026-05-11T08:00:00Z"
+    },
+    {
+      "id": "RB040",
+      "sku": "ROB-G2-S13-040",
+      "name": "หมอกภูผา G2-S13",
+      "grade_id": "G2-S13",
+      "farm_id": "F002",
+      "process": "Natural",
+      "screen_size": 14,
+      "moisture_percent": 12.4,
+      "defect_percent": 1.89,
+      "cupping_score": 70.51,
+      "flavor_notes": [
+        "หอมช็อกโกแลต",
+        "โกโก้",
+        "น้ำตาลทรายแดง"
+      ],
+      "harvest_year": 2025,
+      "price_thb_per_kg": 113,
+      "stock_kg": 1653,
+      "available": true,
+      "created_at": "2025-05-11T08:00:00Z"
+    },
+    {
+      "id": "RB041",
+      "sku": "ROB-PR-041",
+      "name": "ทดลองคั่วพิเศษ PR",
+      "grade_id": "PR",
+      "farm_id": "F003",
+      "process": "Honey",
+      "screen_size": 17,
+      "moisture_percent": 11.8,
+      "defect_percent": 0.6,
+      "cupping_score": 78.5,
+      "flavor_notes": [
+        "โกโก้",
+        "น้ำผึ้ง"
+      ],
+      "harvest_year": 2026,
+      "price_thb_per_kg": 320.0,
+      "stock_kg": 150.0,
+      "available": true
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORD0001",
+      "customer": "ร้านอโรม่าเฮาส์",
+      "order_date": "2026-04-03",
+      "status": "paid",
+      "items": [
+        {
+          "bean_id": "RB039",
+          "quantity_kg": 100,
+          "unit_price": 152,
+          "subtotal": 15200
+        },
+        {
+          "bean_id": "RB018",
+          "quantity_kg": 10,
+          "unit_price": 187,
+          "subtotal": 1870
+        }
+      ],
+      "total_thb": 17070
+    },
+    {
+      "id": "ORD0002",
+      "customer": "บริษัท กาแฟไทยดี จำกัด",
+      "order_date": "2026-01-03",
+      "status": "shipped",
+      "items": [
+        {
+          "bean_id": "RB027",
+          "quantity_kg": 20,
+          "unit_price": 96,
+          "subtotal": 1920
+        },
+        {
+          "bean_id": "RB032",
+          "quantity_kg": 50,
+          "unit_price": 95,
+          "subtotal": 4750
+        },
+        {
+          "bean_id": "RB036",
+          "quantity_kg": 50,
+          "unit_price": 161,
+          "subtotal": 8050
+        }
+      ],
+      "total_thb": 14720
+    },
+    {
+      "id": "ORD0003",
+      "customer": "โรงคั่วดาวคะนอง",
+      "order_date": "2026-10-12",
+      "status": "delivered",
+      "items": [
+        {
+          "bean_id": "RB026",
+          "quantity_kg": 20,
+          "unit_price": 142,
+          "subtotal": 2840
+        }
+      ],
+      "total_thb": 2840
+    },
+    {
+      "id": "ORD0004",
+      "customer": "บริษัท กาแฟไทยดี จำกัด",
+      "order_date": "2026-05-10",
+      "status": "shipped",
+      "items": [
+        {
+          "bean_id": "RB034",
+          "quantity_kg": 100,
+          "unit_price": 175,
+          "subtotal": 17500
+        },
+        {
+          "bean_id": "RB023",
+          "quantity_kg": 30,
+          "unit_price": 167,
+          "subtotal": 5010
+        },
+        {
+          "bean_id": "RB028",
+          "quantity_kg": 30,
+          "unit_price": 141,
+          "subtotal": 4230
+        }
+      ],
+      "total_thb": 26740
+    },
+    {
+      "id": "ORD0005",
+      "customer": "โรงคั่วดาวคะนอง",
+      "order_date": "2026-02-24",
+      "status": "cancelled",
+      "items": [
+        {
+          "bean_id": "RB008",
+          "quantity_kg": 20,
+          "unit_price": 166,
+          "subtotal": 3320
+        }
+      ],
+      "total_thb": 3320
+    },
+    {
+      "id": "ORD0006",
+      "customer": "ร้านอโรม่าเฮาส์",
+      "order_date": "2026-10-10",
+      "status": "pending",
+      "items": [
+        {
+          "bean_id": "RB012",
+          "quantity_kg": 50,
+          "unit_price": 116,
+          "subtotal": 5800
+        },
+        {
+          "bean_id": "RB013",
+          "quantity_kg": 30,
+          "unit_price": 122,
+          "subtotal": 3660
+        },
+        {
+          "bean_id": "RB014",
+          "quantity_kg": 100,
+          "unit_price": 156,
+          "subtotal": 15600
+        }
+      ],
+      "total_thb": 25060
+    },
+    {
+      "id": "ORD0007",
+      "customer": "โรงคั่วดาวคะนอง",
+      "order_date": "2026-03-10",
+      "status": "pending",
+      "items": [
+        {
+          "bean_id": "RB019",
+          "quantity_kg": 20,
+          "unit_price": 277,
+          "subtotal": 5540
+        }
+      ],
+      "total_thb": 5540
+    },
+    {
+      "id": "ORD0008",
+      "customer": "โรงคั่วดาวคะนอง",
+      "order_date": "2026-03-21",
+      "status": "delivered",
+      "items": [
+        {
+          "bean_id": "RB035",
+          "quantity_kg": 10,
+          "unit_price": 149,
+          "subtotal": 1490
+        },
+        {
+          "bean_id": "RB009",
+          "quantity_kg": 10,
+          "unit_price": 151,
+          "subtotal": 1510
+        },
+        {
+          "bean_id": "RB018",
+          "quantity_kg": 100,
+          "unit_price": 187,
+          "subtotal": 18700
+        }
+      ],
+      "total_thb": 21700
+    },
+    {
+      "id": "ORD0009",
+      "customer": "โรงคั่วดาวคะนอง",
+      "order_date": "2026-08-16",
+      "status": "delivered",
+      "items": [
+        {
+          "bean_id": "RB001",
+          "quantity_kg": 100,
+          "unit_price": 139,
+          "subtotal": 13900
+        }
+      ],
+      "total_thb": 13900
+    },
+    {
+      "id": "ORD0010",
+      "customer": "ร้านกาแฟบ้านสวน",
+      "order_date": "2026-02-13",
+      "status": "delivered",
+      "items": [
+        {
+          "bean_id": "RB012",
+          "quantity_kg": 30,
+          "unit_price": 116,
+          "subtotal": 3480
+        },
+        {
+          "bean_id": "RB004",
+          "quantity_kg": 50,
+          "unit_price": 101,
+          "subtotal": 5050
+        }
+      ],
+      "total_thb": 8530
+    },
+    {
+      "id": "ORD0011",
+      "customer": "คาเฟ่ริมคลอง",
+      "order_date": "2026-03-26",
+      "status": "cancelled",
+      "items": [
+        {
+          "bean_id": "RB037",
+          "quantity_kg": 10,
+          "unit_price": 87,
+          "subtotal": 870
+        }
+      ],
+      "total_thb": 870
+    },
+    {
+      "id": "ORD0012",
+      "customer": "บริษัท กาแฟไทยดี จำกัด",
+      "order_date": "2026-10-20",
+      "status": "cancelled",
+      "items": [
+        {
+          "bean_id": "RB006",
+          "quantity_kg": 10,
+          "unit_price": 321,
+          "subtotal": 3210
+        },
+        {
+          "bean_id": "RB016",
+          "quantity_kg": 100,
+          "unit_price": 101,
+          "subtotal": 10100
+        }
+      ],
+      "total_thb": 13310
+    },
+    {
+      "id": "ORD0013",
+      "customer": "บริษัท กาแฟไทยดี จำกัด",
+      "order_date": "2026-08-10",
+      "status": "cancelled",
+      "items": [
+        {
+          "bean_id": "RB034",
+          "quantity_kg": 50,
+          "unit_price": 175,
+          "subtotal": 8750
+        }
+      ],
+      "total_thb": 8750
+    },
+    {
+      "id": "ORD0014",
+      "customer": "ร้านอโรม่าเฮาส์",
+      "order_date": "2026-02-25",
+      "status": "paid",
+      "items": [
+        {
+          "bean_id": "RB020",
+          "quantity_kg": 100,
+          "unit_price": 187,
+          "subtotal": 18700
+        },
+        {
+          "bean_id": "RB037",
+          "quantity_kg": 10,
+          "unit_price": 87,
+          "subtotal": 870
+        }
+      ],
+      "total_thb": 19570
+    },
+    {
+      "id": "ORD0015",
+      "customer": "ร้านอโรม่าเฮาส์",
+      "order_date": "2026-02-06",
+      "status": "pending",
+      "items": [
+        {
+          "bean_id": "RB014",
+          "quantity_kg": 20,
+          "unit_price": 156,
+          "subtotal": 3120
+        },
+        {
+          "bean_id": "RB017",
+          "quantity_kg": 20,
+          "unit_price": 123,
+          "subtotal": 2460
+        },
+        {
+          "bean_id": "RB006",
+          "quantity_kg": 20,
+          "unit_price": 321,
+          "subtotal": 6420
+        }
+      ],
+      "total_thb": 12000
+    }
+  ]
+}
