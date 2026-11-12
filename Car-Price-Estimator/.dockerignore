@@ -1,0 +1,12 @@
+TESA-Small-Project/
+*.md
+.git
+.gitignore
+Dockerfile
+.dockerignore
+__pycache__/
+*.pyc
+*.ipynb
+.env
+node_modules/
+.DS_Store
